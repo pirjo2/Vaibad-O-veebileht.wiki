@@ -1,1 +1,1 @@
-Welcome to the Vaibad-O-veebileht wiki!
+Teretulemast Vaibad OÜ veebilehe Wiki'sse!
